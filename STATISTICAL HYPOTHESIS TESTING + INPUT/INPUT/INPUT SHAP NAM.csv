@@ -1,0 +1,59 @@
+feature,nam_importance
+age,0.018063427338376643
+days_since_last_login,0.08384072774648667
+avg_time_spent,0.025256633065640927
+avg_transaction_value,0.14606855784729122
+avg_frequency_login_days,0.026211348505923524
+points_in_wallet,1.7637130199968816
+joining_year,0.01157673541456461
+joining_month,0.08182466457784175
+joining_day_of_week,0.04935191751644015
+days_since_joining,0.014829791161231697
+last_visit_hour,0.043061655662953856
+last_visit_day_of_week,0.012791150249540806
+days_since_last_visit,0.10627135634422302
+gender_F,0.06125555218756199
+gender_M,0.07877059280872345
+gender_Unknown,0.06459344378858804
+region_category_City,0.05996007099747658
+region_category_Town,0.10495956242084503
+region_category_Village,0.07640985238552093
+membership_category_Basic Membership,0.6725095549225807
+membership_category_Gold Membership,0.012482504462823271
+membership_category_No Membership,0.7945926089286804
+membership_category_Platinum Membership,2.285529746711254
+membership_category_Premium Membership,2.2746785045601428
+membership_category_Silver Membership,0.10907407104969025
+joined_through_referral_?,0.11658430932462216
+joined_through_referral_No,0.08225211501121521
+joined_through_referral_Yes,0.01893861795961857
+preferred_offer_types_Credit/Debit Card Offers,0.09821196393668652
+preferred_offer_types_Gift Vouchers/Coupons,0.048901270166039464
+preferred_offer_types_Without Offers,0.035045012511312965
+medium_of_operation_?,0.10862789849191903
+medium_of_operation_Both,0.11177200078964233
+medium_of_operation_Desktop,0.11138294637203217
+medium_of_operation_Smartphone,0.021260077133774757
+internet_option_Fiber_Optic,0.10332569479942322
+internet_option_Mobile_Data,0.095512256026268
+internet_option_Wi-Fi,0.04367949154227972
+used_special_discount_No,0.022872389256954194
+used_special_discount_Yes,0.020750667974352835
+offer_application_preference_No,0.056293498959392306
+offer_application_preference_Yes,0.07011035606078804
+past_complaint_No,0.0029853531159460545
+past_complaint_Yes,0.026282479986548424
+complaint_status_No Information Available,0.06320210406556726
+complaint_status_Not Applicable,0.08328887820243835
+complaint_status_Solved,0.08275370107591153
+complaint_status_Solved in Follow-up,0.05626305657997727
+complaint_status_Unsolved,0.019396336007863283
+feedback_No reason specified,0.09808407723903656
+feedback_Poor Customer Service,0.008365661837160587
+feedback_Poor Product Quality,0.06732075522840023
+feedback_Poor Website,0.0459391288459301
+feedback_Products always in Stock,0.8713192479684949
+feedback_Quality Customer Care,0.5201146335452795
+feedback_Reasonable Price,0.8078030206337571
+feedback_Too many ads,0.0027860787231475115
+feedback_User Friendly Website,0.4936069679930806

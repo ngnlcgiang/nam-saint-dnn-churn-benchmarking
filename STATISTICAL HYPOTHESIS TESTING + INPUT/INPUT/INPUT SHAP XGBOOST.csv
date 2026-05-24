@@ -1,0 +1,59 @@
+feature,shap_importance
+age,0.12674242
+days_since_last_login,0.09211593
+avg_time_spent,0.15803173
+avg_transaction_value,0.22311653
+avg_frequency_login_days,0.11532026
+points_in_wallet,1.9253608
+joining_year,0.0013544294
+joining_month,0.10409257
+joining_day_of_week,0.06838092
+days_since_joining,0.16969308
+last_visit_hour,0.115109414
+last_visit_day_of_week,0.0
+days_since_last_visit,0.0
+gender_F,0.013117985
+gender_M,0.03245068
+gender_Unknown,0.000737368
+region_category_City,0.02870449
+region_category_Town,0.02327095
+region_category_Village,0.018420413
+membership_category_Basic Membership,0.68726546
+membership_category_Gold Membership,0.07781995
+membership_category_No Membership,0.7082048
+membership_category_Platinum Membership,0.8190868
+membership_category_Premium Membership,0.8418731
+membership_category_Silver Membership,0.05302862
+joined_through_referral_?,0.021038527
+joined_through_referral_No,0.034269173
+joined_through_referral_Yes,0.044886287
+preferred_offer_types_Credit/Debit Card Offers,0.03364901
+preferred_offer_types_Gift Vouchers/Coupons,0.030969284
+preferred_offer_types_Without Offers,0.035120483
+medium_of_operation_?,0.0217318
+medium_of_operation_Both,0.012732925
+medium_of_operation_Desktop,0.032542266
+medium_of_operation_Smartphone,0.0313663
+internet_option_Fiber_Optic,0.046815056
+internet_option_Mobile_Data,0.023648264
+internet_option_Wi-Fi,0.031770017
+used_special_discount_No,0.027343716
+used_special_discount_Yes,0.0
+offer_application_preference_No,0.059943803
+offer_application_preference_Yes,0.0
+past_complaint_No,0.033974536
+past_complaint_Yes,0.0
+complaint_status_No Information Available,0.039744772
+complaint_status_Not Applicable,0.0
+complaint_status_Solved,0.024757868
+complaint_status_Solved in Follow-up,0.014239793
+complaint_status_Unsolved,0.017257623
+feedback_No reason specified,0.017065778
+feedback_Poor Customer Service,0.025248198
+feedback_Poor Product Quality,0.026450241
+feedback_Poor Website,0.018353846
+feedback_Products always in Stock,0.17370415
+feedback_Quality Customer Care,0.16699252
+feedback_Reasonable Price,0.17580576
+feedback_Too many ads,0.021026686
+feedback_User Friendly Website,0.17252003
